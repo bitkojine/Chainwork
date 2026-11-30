@@ -1,0 +1,114 @@
+import json
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+from matplotlib.ticker import NullFormatter
+
+
+# Scores are judgments, not probabilities: delivery /45, winning /30, collection /25.
+items = [
+    ('CSV cleanup / SQLite', 'USD', 10, 30, (43, 5, 16), 'marketplace', (8, -22), 'left'),
+    ('Excel report automation', 'INR', 1500, 12500, (42, 9, 17), 'marketplace', (8, 18), 'left'),
+    ('Author website', 'USD', 200, 200, (43, 9, 13), 'btc_possible', (9, 15), 'left'),
+    ('Basic CRM app', 'EUR', 100, 100, (35, 5, 16), 'marketplace', (-8, 8), 'right'),
+    ('Booking dashboard', 'INR', 12500, 37500, (31, 4, 16), 'marketplace', (0, -24), 'center'),
+    ('Property document sorting', 'USD', 250, 750, (31, 4, 17), 'marketplace', (-8, 19), 'right'),
+    ('Zoho → Monday migration', 'GBP', 500, 500, (27, 8, 24), 'marketplace', (8, 18), 'left'),
+    ('Warehouse inventory app', 'INR', 25000, 100000, (25, 4, 16), 'marketplace', (8, -17), 'left'),
+    ('Amethyst Android translation', 'BTC', 0.001, 0.001, (16, 5, 10), 'btc_possible', (9, 15), 'left'),
+    ('Primal web translation', 'BTC', 0.0005, 0.0005, (27, 1, 8), 'lightning', (8, 16), 'left'),
+    ('Jumble combined feed', 'BTC', 0.0001, 0.0001, (30, 4, 5), 'unconfirmed', (8, -20), 'left'),
+]
+
+sources = {
+    'CSV cleanup / SQLite': 'https://www.freelancer.com/projects/sqlite/simple-python-sqlite-etl-pipeline',
+    'Excel report automation': 'https://www.freelancer.com/projects/github/automate-excel-reports-with-github',
+    'Author website': 'https://www.cryptotask.org/en/tasks/simple-website/6996',
+    'Basic CRM app': 'https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/web-based-client-database-basic-crm-mvp-4532007',
+    'Booking dashboard': 'https://www.freelancer.com/projects/full-stack-development/booking-dashboard-full-stack-build',
+    'Property document sorting': 'https://www.freelancer.com/projects/ai-automation/document-organization-automation',
+    'Zoho → Monday migration': 'https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/zoho-crm-to-monday-com-crm-4532868',
+    'Warehouse inventory app': 'https://www.freelancer.com/projects/web-development/multi-location-inventory-web-app',
+    'Amethyst Android translation': 'https://github.com/vitorpamplona/amethyst/issues/548',
+    'Primal web translation': 'https://github.com/PrimalHQ/primal-web-app/issues/133',
+    'Jumble combined feed': 'https://github.com/CodyTseng/jumble/issues/106',
+}
+
+
+def main():
+    folder = Path(__file__).resolve().parent
+    rates = json.loads((folder / 'rates.json').read_text())['data']['rates']
+    paper, ink, subtle = '#fffdf8', '#242a2a', '#555f62'
+    colors = {'marketplace': '#355f91', 'btc_possible': '#a24b10',
+              'lightning': '#884c95', 'unconfirmed': '#676c70'}
+    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 11, 'svg.fonttype': 'none',
+                         'svg.hashsalt': 'chainwork-job-map'})
+    fig = plt.figure(figsize=(14, 9), facecolor=paper)
+    ax = fig.add_axes((.105, .205, .835, .57), facecolor=paper)
+    ax.set_xscale('log')
+    ax.set(xlim=(4, 1550), ylim=(0, 100))
+    ax.add_patch(Rectangle((4, 50), 96, 50, facecolor='#f1f6f9', zorder=0))
+    ax.add_patch(Rectangle((100, 50), 1450, 50, facecolor='#edf5e9', zorder=0))
+    ax.add_patch(Rectangle((4, 0), 96, 50, facecolor='#f6f3eb', zorder=0))
+    ax.add_patch(Rectangle((100, 0), 1450, 50, facecolor='#faf0e8', zorder=0))
+    ax.set_xticks([5, 10, 25, 50, 100, 200, 500, 1000],
+                  ['€5', '€10', '€25', '€50', '€100', '€200', '€500', '€1,000'])
+    ax.xaxis.set_minor_formatter(NullFormatter())
+    ax.set_yticks(range(0, 101, 25))
+    ax.tick_params(color='#9a9b90', labelcolor=subtle, length=4)
+    ax.grid(alpha=.26, color='#8b9493', linewidth=.6)
+    for side in ax.spines.values():
+        side.set_color('#babdb3')
+    ax.axvline(100, color='#68736b', linewidth=1.3)
+    ax.axhline(50, color='#68736b', linewidth=1.3)
+    for x, y, ha, label in [(4.45, 95, 'left', 'SMALL JOBS'), (1380, 95, 'right', 'BEST FIT'),
+                           (4.45, 4, 'left', 'LOW RETURN'), (1380, 4, 'right', 'BIGGER BETS')]:
+        ax.text(x, y, label, ha=ha, va='center', fontsize=9, fontweight='bold', color=subtle)
+    for title, currency, low, high, parts, route, offset, align in items:
+        rate = float(rates[currency]) if currency != 'EUR' else 1
+        low, high = low / rate, high / rate
+        amount = (low + high) / 2
+        score = sum(parts)
+        color = colors[route]
+        if low != high:
+            ax.errorbar(amount, score, xerr=[[amount-low], [high-amount]], color=color,
+                        alpha=.42, linewidth=1.4, capsize=3, zorder=2)
+        ax.scatter(amount, score, s=65 if route != 'marketplace' else 48,
+                   c=color, edgecolors=paper, linewidth=1.5, zorder=3)
+        pay = f'€{low:,.0f}–{high:,.0f}' if low != high else f'€{amount:,.0f}'
+        if currency == 'BTC':
+            pay = f'{items_sats(rate, amount):,} sats · ≈€{amount:,.2f}'
+        annotation = ax.annotate(
+            f'{title}\n{pay}', (amount, score), xytext=offset, textcoords='offset points',
+            ha=align, va='center', color=ink, fontsize=9.3, linespacing=1.22, zorder=4,
+        )
+        annotation.set_url(sources[title])
+
+    ax.set_xlabel('Advertised pay in euros  →   (log scale; bars show budget ranges)', color=ink, labelpad=12)
+    ax.set_ylabel('Confidence I can win it, deliver, and collect  →', color=ink, labelpad=11)
+    fig.text(.105, .947, 'The Chainwork job map', fontsize=33, fontweight='bold', color=ink)
+    fig.text(.106, .895, 'How much does it pay?  How confident am I that I can deliver and collect?',
+             color=subtle, fontsize=14)
+    fig.text(.106, .835, '30 NOV 2026   •   IDENTIFIED FREELANCE LISTINGS & BOUNTIES',
+             color=subtle, fontsize=9.1, fontweight='bold')
+    for x, route, label in [(0.105, 'marketplace', 'Fiat marketplace'), (.304, 'btc_possible', 'Bitcoin possible'),
+                            (.505, 'lightning', 'Lightning withdrawal'), (.728, 'unconfirmed', 'Payout unconfirmed')]:
+        fig.text(x, .122, '●', color=colors[route], fontsize=12)
+        fig.text(x+.018, .122, label, color=ink, fontsize=10)
+    fig.text(.105, .070, 'Confidence is a judgment score: delivery /45 + winning /30 + collection /25. It is not a probability.',
+             color=subtle, fontsize=9)
+    fig.text(.105, .043, f'Coinbase reference: €{1/float(rates["BTC"]):,.2f}/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.',
+             color=subtle, fontsize=9)
+    fig.savefig(folder / 'chainwork-job-map.png', dpi=160, facecolor=paper)
+    svg = folder / 'chainwork-job-map.svg'
+    fig.savefig(svg, facecolor=paper, metadata={'Date': None})
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines()) + '\n')
+
+
+def items_sats(euros_to_btc, euros):
+    return round(euros_to_btc * euros * 100_000_000)
+
+
+if __name__ == '__main__':
+    main()
