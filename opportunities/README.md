@@ -53,6 +53,12 @@ This approach draws on George Mack's [High Agency](https://www.highagency.com/),
 
 Contest prize pools are distinct from fees paid to one contractor. These platforms belong on the sourcing watchlist. Rank an individual listing only after checking its effective reward, rules, and handoff.
 
+The jq round remained open for entry, but all 86 design leaves were covered by accepted leaf or group commits at [campaign head](https://github.com/makedotfun/spec-jq/commit/f0e8bdc67b38fd1110e15d3bda9d7019c648e598), and the performance lane was closed for the round.
+
+The next candidate is the [Python standard library port desk](https://make.fun/bounty/desk-pystd-port-20261201), scheduled to open **1 December at 14:00 Vilnius time**. No entry fee or transcript files are required. The published requirements report 250 USDC in escrow, with payouts of 2–50 USDC across 50 places. The desk had no unleased units at the last check. On opening, check for one available unit, then lease it before preparing its specific port. Submission and prize collection require a Solana signer.
+
+Run `python3 opportunities/makefun_preflight.py desk-pystd-port-20261201` to recheck the published entry window, fee, escrow and prize bands without a wallet.
+
 ### Direct payment search
 
 | Lead | What the original source showed |
