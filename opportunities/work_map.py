@@ -66,11 +66,11 @@ sources = {
 # Independent leads need evidence for every step through receipt of real payment.
 verified_end_to_end: dict[str, str] = {}
 assistance_required = {
-    'Inventory spreadsheet cleanup': 'Needs Freelancer access',
-    'Coffee shop website': 'Needs PeoplePerHour access',
-    'ASP.NET deployment to Azure': 'Needs PeoplePerHour access',
-    'React booking fixes': 'Needs PeoplePerHour + Safari access',
-    'Live inventory dashboard': 'Needs Freelancer access',
+    'Inventory spreadsheet cleanup': 'Account holder submits bid',
+    'Coffee shop website': 'Account holder submits proposal',
+    'ASP.NET deployment to Azure': 'Account holder submits proposal',
+    'React booking fixes': 'Needs manual proposal + Safari access',
+    'Live inventory dashboard': 'Account holder submits bid',
 }
 
 

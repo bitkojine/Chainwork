@@ -8,7 +8,12 @@ Check the full path from application through delivery, verification, submission,
 
 **Current result: 5 assisted leads, 0 verified independent leads.**
 
-The [inventory cleanup](https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet) was still open with 69 proposals on recheck. The [before-and-after sample](../examples/inventory-cleanup/README.md) is ready. The specific handoff is access to a signed-in Freelancer account, including any identity or payout setup the platform asks the account holder to complete. Chainwork can prepare the bid and handle the spreadsheet work and delivery.
+The [inventory cleanup](https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet) was still open with 71 proposals on recheck. The [before-and-after sample](../examples/inventory-cleanup/README.md) is ready. Chainwork can prepare the bid and do the spreadsheet work. Under the currently available access, the account holder would submit the bid and handle any required verification.
+
+## Marketplace submission and payment terms
+
+- [Freelancer's agreement](https://www.freelancer.com/about/terms) prohibits automated access without express written permission and says login credentials should not be shared. A signed-in session alone does not establish a permitted automated bidding route. Its [fee schedule](https://www.freelancer.com/feesandcharges) lists a standard $20 minimum available account balance to bid, a 10% or $5 minimum seller fee on fixed-price jobs, and a $50 minimum withdrawal after fees. A ₹15,000 bid (≈€149) leaves roughly ₹13,500 (≈€134) before withdrawal fees and taxes. The balance requirement is separate from the seller fee.
+- [PeoplePerHour's terms](https://www.peopleperhour.com/static/terms) require a personal account and prohibit using another person's account. Its [freelancer guide](https://support.peopleperhour.com/hc/en-us/articles/205217167-Freelancer-Guide) says the earnings clearing period can take approximately 14 working days. The account holder would submit the proposal under the currently available access.
 
 | Leads | Why they are off the chart |
 |---|---|
