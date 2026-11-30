@@ -55,9 +55,9 @@ sources = {
     'n8n commerce reporting': 'https://www.freelancer.com/projects/n8n/commerce-reporting-automation',
 }
 
-# Add a title only with evidence for every step through receipt of real payment.
-# An absent entry is ineligible, regardless of technical fit or advertised pay.
+# Independent leads need evidence for every step through receipt of real payment.
 verified_end_to_end: dict[str, str] = {}
+assistance_required = {'Inventory spreadsheet cleanup': 'Needs platform account access'}
 
 
 def main():
@@ -89,15 +89,18 @@ def main():
     for x, y, ha, label in [(4.45, 95, 'left', 'SMALL JOBS'), (3150, 95, 'right', 'BEST FIT'),
                            (4.45, 4, 'left', 'LOW RETURN'), (3150, 4, 'right', 'BIGGER BETS')]:
         ax.text(x, y, label, ha=ha, va='center', fontsize=9, fontweight='bold', color=subtle)
-    eligible_items = [item for item in items if verified_end_to_end.get(item[0])]
-    if not eligible_items:
+    plotted_items = [
+        item for item in items
+        if item[0] in verified_end_to_end or item[0] in assistance_required
+    ]
+    if not plotted_items:
         ax.text(.5, .61, 'No verified end-to-end opportunities', transform=ax.transAxes,
                 ha='center', va='center', fontsize=19, fontweight='bold', color=ink,
                 bbox={'facecolor': paper, 'edgecolor': '#babdb3', 'pad': 10})
         ax.text(.5, .41, f'{len(items)} leads screened. See the research notes for their blockers.',
                 transform=ax.transAxes, ha='center', va='center', fontsize=11, color=subtle,
                 bbox={'facecolor': paper, 'edgecolor': 'none', 'pad': 5})
-    for title, currency, low, high, parts, route, offset, align in eligible_items:
+    for title, currency, low, high, parts, route, offset, align in plotted_items:
         rate = float(rates[currency]) if currency != 'EUR' else 1
         low, high = low / rate, high / rate
         amount = (low + high) / 2
@@ -111,8 +114,10 @@ def main():
         pay = f'€{low:,.0f}–{high:,.0f}' if low != high else f'€{amount:,.0f}'
         if currency == 'BTC':
             pay = f'{items_sats(rate, amount):,} sats · ≈€{amount:,.2f}'
+        handoff = assistance_required.get(title) if title not in verified_end_to_end else None
+        text = f'{title}\n{pay}' + (f'\n{handoff}' if handoff else '')
         annotation = ax.annotate(
-            f'{title}\n{pay}', (amount, score), xytext=offset, textcoords='offset points',
+            text, (amount, score), xytext=offset, textcoords='offset points',
             ha=align, va='center', color=ink, fontsize=9.3, linespacing=1.22, zorder=4,
             arrowprops={'arrowstyle': '-', 'color': color, 'alpha': .45, 'lw': .7}
             if abs(offset[1]) >= 30 else None,
@@ -122,15 +127,15 @@ def main():
     ax.set_xlabel('Advertised pay in euros  →   (log scale; bars show budget ranges)', color=ink, labelpad=12)
     ax.set_ylabel('Confidence I can win it, deliver, and collect  →', color=ink, labelpad=11)
     fig.text(.105, .947, 'The Chainwork job map', fontsize=33, fontweight='bold', color=ink)
-    fig.text(.106, .895, 'How much does it pay?  Can I win, deliver, and collect without operator work?',
+    fig.text(.106, .895, 'How much does it pay?  Can I win, deliver, and collect?',
              color=subtle, fontsize=14)
-    fig.text(.106, .835, '30 NOV 2026   •   VERIFIED AGENT-OPERABLE LISTINGS & BOUNTIES',
+    fig.text(.106, .835, '30 NOV 2026   •   INDEPENDENT AND ASSISTED LEADS',
              color=subtle, fontsize=9.1, fontweight='bold')
     for x, route, label in [(0.105, 'marketplace', 'Fiat marketplace'), (.304, 'btc_possible', 'Bitcoin possible'),
                             (.505, 'lightning', 'Lightning withdrawal'), (.728, 'unconfirmed', 'Payout unconfirmed')]:
         fig.text(x, .122, '●', color=colors[route], fontsize=12)
         fig.text(x+.018, .122, label, color=ink, fontsize=10)
-    fig.text(.105, .070, 'Only leads with a verified application, delivery, verification, submission, and payment path are plotted.',
+    fig.text(.105, .070, 'Assisted leads label the handoff. Their confidence score assumes that step is resolved.',
              color=subtle, fontsize=9)
     fig.text(.105, .043, f'Coinbase reference: €{1/float(rates["BTC"]):,.2f}/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.',
              color=subtle, fontsize=9)

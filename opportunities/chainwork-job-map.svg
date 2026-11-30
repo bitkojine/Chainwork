@@ -446,6 +446,30 @@ L 505.777092 145.8
 L 947.52 330.48
 " clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #68736b; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
+   <g id="LineCollection_1">
+    <path d="M 532.921348 252.9144
+L 669.421116 252.9144
+" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
+   </g>
+   <g id="line2d_50">
+    <defs>
+     <path id="m83afda1a67" d="M 0 3
+L 0 -3
+" style="stroke: #355f91; stroke-opacity: 0.42"/>
+    </defs>
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m83afda1a67" x="532.921348" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
+    </g>
+   </g>
+   <g id="line2d_51">
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m83afda1a67" x="669.421116" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
+    </g>
+   </g>
+   <g id="line2d_52">
+    <path d="M 619.043113 252.9144
+" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
    <g id="patch_7">
     <path d="M 105.84 515.16
 L 105.84 145.8
@@ -478,67 +502,74 @@ L 947.52 145.8
    <g id="text_20">
     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #555f62" x="934.429225" y="502.869037" transform="rotate(-0 934.429225 502.869037)">BIGGER BETS</text>
    </g>
-   <g id="text_21">
-    <g id="patch_11">
-     <path d="M 319.479062 309.114619
-L 733.880937 309.114619
-L 733.880937 270.586181
-L 319.479062 270.586181
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m92cf1b09a5" d="M 0 3.464102
+C 0.91869 3.464102 1.799877 3.099102 2.44949 2.44949
+C 3.099102 1.799877 3.464102 0.91869 3.464102 0
+C 3.464102 -0.91869 3.099102 -1.799877 2.44949 -2.44949
+C 1.799877 -3.099102 0.91869 -3.464102 0 -3.464102
+C -0.91869 -3.464102 -1.799877 -3.099102 -2.44949 -2.44949
+C -3.099102 -1.799877 -3.464102 -0.91869 -3.464102 0
+C -3.464102 0.91869 -3.099102 1.799877 -2.44949 2.44949
+C -1.799877 3.099102 -0.91869 3.464102 0 3.464102
 z
-" style="fill: #fffdf8; stroke: #babdb3; stroke-linejoin: miter"/>
+" style="stroke: #fffdf8; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m92cf1b09a5" x="619.043113" y="252.9144" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
     </g>
-    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #242a2a" x="526.68" y="295.093213" transform="rotate(-0 526.68 295.093213)">No verified end-to-end opportunities</text>
    </g>
-   <g id="text_22">
-    <g id="patch_12">
-     <path d="M 354.094297 373.995369
-L 699.265703 373.995369
-L 699.265703 353.449431
-L 354.094297 353.449431
-z
-" style="fill: #fffdf8"/>
-    </g>
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555f62" x="526.68" y="366.757713" transform="rotate(-0 526.68 366.757713)">21 leads screened. See the research notes for their blockers.</text>
+   <g id="text_21">
+    <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.043113 216.925322)">Inventory spreadsheet cleanup</text>
+    </a>
+    <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.043113 227.480619)">€124–373</text>
+    </a>
+    <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.043113 238.035915)">Needs platform account access</text>
+    </a>
    </g>
   </g>
-  <g id="text_23">
+  <g id="text_22">
    <text style="font-weight: 700; font-size: 33px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="105.84" y="34.344" transform="rotate(-0 105.84 34.344)">The Chainwork job map</text>
   </g>
+  <g id="text_23">
+   <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="68.04" transform="rotate(-0 106.848 68.04)">How much does it pay?  Can I win, deliver, and collect?</text>
+  </g>
   <g id="text_24">
-   <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="68.04" transform="rotate(-0 106.848 68.04)">How much does it pay?  Can I win, deliver, and collect without operator work?</text>
+   <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="106.92" transform="rotate(-0 106.848 106.92)">30 NOV 2026   •   INDEPENDENT AND ASSISTED LEADS</text>
   </g>
   <g id="text_25">
-   <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="106.92" transform="rotate(-0 106.848 106.92)">30 NOV 2026   •   VERIFIED AGENT-OPERABLE LISTINGS &amp; BOUNTIES</text>
-  </g>
-  <g id="text_26">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #355f91" x="105.84" y="568.944" transform="rotate(-0 105.84 568.944)">●</text>
   </g>
-  <g id="text_27">
+  <g id="text_26">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="123.984" y="568.944" transform="rotate(-0 123.984 568.944)">Fiat marketplace</text>
   </g>
-  <g id="text_28">
+  <g id="text_27">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a24b10" x="306.432" y="568.944" transform="rotate(-0 306.432 568.944)">●</text>
   </g>
-  <g id="text_29">
+  <g id="text_28">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="324.576" y="568.944" transform="rotate(-0 324.576 568.944)">Bitcoin possible</text>
   </g>
-  <g id="text_30">
+  <g id="text_29">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #884c95" x="509.04" y="568.944" transform="rotate(-0 509.04 568.944)">●</text>
   </g>
-  <g id="text_31">
+  <g id="text_30">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="527.184" y="568.944" transform="rotate(-0 527.184 568.944)">Lightning withdrawal</text>
   </g>
-  <g id="text_32">
+  <g id="text_31">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #676c70" x="733.824" y="568.944" transform="rotate(-0 733.824 568.944)">●</text>
   </g>
-  <g id="text_33">
+  <g id="text_32">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="751.968" y="568.944" transform="rotate(-0 751.968 568.944)">Payout unconfirmed</text>
   </g>
-  <g id="text_34">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Only leads with a verified application, delivery, verification, submission, and payment path are plotted.</text>
+  <g id="text_33">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Assisted leads label the handoff. Their confidence score assumes that step is resolved.</text>
   </g>
-  <g id="text_35">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="620.136" transform="rotate(-0 105.84 620.136)">Coinbase reference: €53,463.69/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.</text>
+  <g id="text_34">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="620.136" transform="rotate(-0 105.84 620.136)">Coinbase reference: €53,911.51/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.</text>
   </g>
  </g>
  <defs>

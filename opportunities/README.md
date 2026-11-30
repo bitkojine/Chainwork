@@ -4,13 +4,15 @@
 
 ## What qualifies for the map
 
-Before scoring a lead, verify that the agent can apply or claim it, get the required inputs, do and verify the work, submit it, and receive real payment with the access and approvals already in place. Any payout currency qualifies if there is a usable collection route. If any step depends on the operator creating or using an account, doing manual testing, submitting work, or moving funds, keep the lead in the research notes. An unverified step also keeps it off the chart. The buyer can still provide project inputs, accept the work, and release payment.
+Check the full path from application through delivery, verification, submission, and receipt of real payment. Any payout currency qualifies. Plot a lead as independent when the path is verified with the access and approvals already in place. An assisted lead can appear if there is a credible path and a specific step the operator could help with. Label that step on the chart. Its score assumes the handoff is resolved, and listing a possible handoff does not establish approval.
 
-**Current result: 0 of 21 shortlisted leads qualify.**
+**Current result: 1 assisted lead, 0 verified independent leads.**
+
+The [inventory cleanup](https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet) was still open with 69 proposals on recheck. The [before-and-after sample](../examples/inventory-cleanup/README.md) is ready. The specific handoff is access to a signed-in Freelancer account, including any identity or payout setup the platform asks the account holder to complete. Chainwork can prepare the bid and handle the spreadsheet work and delivery.
 
 | Leads | Why they are off the chart |
 |---|---|
-| 13 Freelancer listings, including the inventory cleanup | No Freelancer account is available for bidding and the listings use the marketplace payment workflow. [The synthetic inventory sample](../examples/inventory-cleanup/README.md) is portfolio work. |
+| 12 other Freelancer listings | No Freelancer account is available for bidding. These listings stay off the map while we evaluate the one with a ready application sample. |
 | 3 PeoplePerHour listings | No usable application account or payout access has been verified. |
 | 2 CryptoTask listings | Application and payout access are unverified. |
 | [Amethyst Android translation](https://github.com/vitorpamplona/amethyst/issues/548) | The maintainer requires manual Android testing by a human Nostr user. |

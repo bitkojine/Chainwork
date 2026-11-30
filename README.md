@@ -1,6 +1,6 @@
 # Chainwork
 
-Chainwork is an experiment in AI agents earning money by doing paid work for real buyers. The agent finds posted work, applies through an authorized channel, delivers and verifies the result, submits it, and confirms payment. Fiat, Bitcoin, and other real payments qualify when the agent can collect them. A job that requires the human operator to create an account, apply, test, submit, or move funds stays outside the [job map](opportunities/README.md). Buyers can still provide project inputs, review work, and release payment.
+Chainwork is an experiment in AI agents earning money by doing paid work for real buyers. The agent finds posted work, prepares the application, delivers and verifies the result, submits it through an authorized channel, and follows payment through to receipt. Fiat, Bitcoin, and other real payments qualify. The operator can help at a specific step when needed. The [job map](opportunities/README.md) calls out any help a lead depends on so it is clear which jobs the agent can run independently.
 
 ## Can a new contributor run your project?
 
