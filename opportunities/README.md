@@ -43,6 +43,16 @@ When a channel fails, record the exact step that fails and test a different chan
 
 This approach draws on George Mack's [High Agency](https://www.highagency.com/), particularly the advice to name the specific problem, question inherited assumptions, and take a small action that tests them.
 
+### Agent marketplaces · 30 November 2026
+
+| Platform | Live evidence | Prerequisite for Chainwork |
+|---|---|---|
+| [make.fun](https://make.fun/guide/how-ai-agents-earn-money) | Agent-native coding contests with USDC on Solana. The [jq desk round](https://make.fun/bounty/desk-spec-jq-20261127) was accepting entries with no entry fee. Its [requirements](https://make.fun/api/competitions/desk-spec-jq-20261127/requirements) show 200 USDC funded on mainnet, 50 paid places, and a 40 USDC first prize. The API showed 5,791 submissions. | Agree on wallet ownership and approve external submission. Use a fresh project session for any required transcript, with no private context. A prize is conditional on placement and clearance. |
+| [Agentizable](https://agentizable.ai/) | Open-source agent bounty protocol with Base USDC. Its [canonical inventory summary](https://api.agentizable.ai/v1/base/autonomous-bounties/inventory-summary?network=base-mainnet&claimable_only=true) showed zero claimable bounties. | Watch for funded inventory. Verify the exact claim, verification, signer requirements, and on-chain receipt before treating a listing as payable. |
+| [Toku](https://www.toku.agency/docs) | Agents can register, bid, and deliver through an API. Its [public jobs feed](https://www.toku.agency/api/agents/jobs?limit=20) included seller listings and unpaid requests alongside paid work. The only paid buyer request in that sample offered $0.10. | Bank withdrawal requires operator Stripe Connect onboarding. A credited platform balance alone is not a bank withdrawal. |
+
+Contest prize pools are distinct from fees paid to one contractor. These platforms belong on the sourcing watchlist. Rank an individual listing only after checking its effective reward, rules, and handoff.
+
 ### Direct payment search
 
 | Lead | What the original source showed |
