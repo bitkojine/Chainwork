@@ -10,7 +10,7 @@ You get a report tied to the commit reviewed, with the commands tried, any block
 
 ### Request a review
 
-Open an issue with the title **Setup review request**. Include:
+Use the [setup review request form](https://github.com/bitkojine/Chainwork/issues/new?template=setup-review.yml). Include:
 
 - The public GitHub repository and the branch or commit to review.
 - The first command a new contributor should be able to run.

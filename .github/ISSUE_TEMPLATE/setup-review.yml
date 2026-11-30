@@ -1,0 +1,28 @@
+name: Setup review request
+description: Request a review of one documented setup workflow on Linux.
+title: "Setup review request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Requests are public. Use public repositories and test data.
+        Wait for scope, timing, and payment instructions before sending Bitcoin.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Link to the public GitHub repository and include the branch or commit to review.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: First successful run
+      description: What should a new contributor run, and what output or result should they see?
+    validations:
+      required: true
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: Known prerequisites
+      description: Include tool versions or external services if known. Leave out credentials and private data.
