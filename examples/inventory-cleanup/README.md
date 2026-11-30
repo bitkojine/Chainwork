@@ -1,6 +1,6 @@
 # Inventory cleanup sample
 
-[Before workbook](Inventory-Before.xlsx) · [Cleaned workbook](Inventory-Cleaned.xlsx)
+[Before-and-after preview](Inventory-Before-and-After.png) · [Before workbook](Inventory-Before.xlsx) · [Cleaned workbook](Inventory-Cleaned.xlsx)
 
 This example uses synthetic inventory data. The cleaned workbook contains one editable worksheet named **Cleaned**, with filterable headers and all six original columns.
 
