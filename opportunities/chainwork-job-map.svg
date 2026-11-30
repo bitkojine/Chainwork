@@ -743,44 +743,28 @@ z
     </g>
    </g>
    <g id="PathCollection_12">
-    <defs>
-     <path id="m75e9baa960" d="M -0 4.898979
-L 4.898979 0
-L 0 -4.898979
-L -4.898979 -0
-z
-" style="stroke: #fffdf8; stroke-width: 1.5"/>
-    </defs>
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m75e9baa960" x="695.212427" y="263.9952" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+     <use xlink:href="#m92cf1b09a5" x="695.212427" y="263.9952" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="PathCollection_13">
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m75e9baa960" x="882.090199" y="323.0928" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+     <use xlink:href="#m92cf1b09a5" x="882.090199" y="323.0928" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="PathCollection_14">
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m75e9baa960" x="505.34219" y="363.7224" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+     <use xlink:href="#m92cf1b09a5" x="505.34219" y="363.7224" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="PathCollection_15">
-    <defs>
-     <path id="m53c03e59ac" d="M -0 5.700877
-L 5.700877 0
-L 0 -5.700877
-L -5.700877 -0
-z
-" style="stroke: #fffdf8; stroke-width: 1.5"/>
-    </defs>
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m53c03e59ac" x="545.621884" y="315.7056" style="fill: #a24b10; stroke: #fffdf8; stroke-width: 1.5"/>
+     <use xlink:href="#md0249366d0" x="545.621884" y="315.7056" style="fill: #a24b10; stroke: #fffdf8; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="PathCollection_16">
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m75e9baa960" x="695.212427" y="319.3992" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+     <use xlink:href="#m92cf1b09a5" x="695.212427" y="319.3992" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_21">
@@ -966,7 +950,7 @@ Q 671.024781 340.011699 693.688278 320.698066
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="751.968" y="568.944" transform="rotate(-0 751.968 568.944)">Payout unconfirmed</text>
   </g>
   <g id="text_48">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Diamonds mark new leads. Confidence is a judgment score: delivery /45 + winning /30 + collection /25.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Confidence is a judgment score: delivery /45 + winning /30 + collection /25.</text>
   </g>
   <g id="text_49">
    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="620.136" transform="rotate(-0 105.84 620.136)">Coinbase reference: €53,601.63/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.</text>

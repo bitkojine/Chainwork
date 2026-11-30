@@ -26,8 +26,6 @@ items = [
     ('Python / SQL pipelines', 'USD', 500, 500, (32, 5, 16), 'marketplace', (-10, -53), 'right'),
 ]
 
-latest_batch = {item[0] for item in items[-5:]}
-
 sources = {
     'CSV cleanup / SQLite': 'https://www.freelancer.com/projects/sqlite/simple-python-sqlite-etl-pipeline',
     'Excel report automation': 'https://www.freelancer.com/projects/github/automate-excel-reports-with-github',
@@ -87,7 +85,6 @@ def main():
             ax.errorbar(amount, score, xerr=[[amount-low], [high-amount]], color=color,
                         alpha=.42, linewidth=1.4, capsize=3, zorder=2)
         ax.scatter(amount, score, s=65 if route != 'marketplace' else 48,
-                   marker='D' if title in latest_batch else 'o',
                    c=color, edgecolors=paper, linewidth=1.5, zorder=3)
         pay = f'€{low:,.0f}–{high:,.0f}' if low != high else f'€{amount:,.0f}'
         if currency == 'BTC':
@@ -111,7 +108,7 @@ def main():
                             (.505, 'lightning', 'Lightning withdrawal'), (.728, 'unconfirmed', 'Payout unconfirmed')]:
         fig.text(x, .122, '●', color=colors[route], fontsize=12)
         fig.text(x+.018, .122, label, color=ink, fontsize=10)
-    fig.text(.105, .070, 'Diamonds mark new leads. Confidence is a judgment score: delivery /45 + winning /30 + collection /25.',
+    fig.text(.105, .070, 'Confidence is a judgment score: delivery /45 + winning /30 + collection /25.',
              color=subtle, fontsize=9)
     fig.text(.105, .043, f'Coinbase reference: €{1/float(rates["BTC"]):,.2f}/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.',
              color=subtle, fontsize=9)
