@@ -19,6 +19,13 @@ Before scoring a lead, verify that the agent can apply or claim it, get the requ
 
 [GitHub Bounties](https://githubbounties.xyz/board) is an additional source now that USDC is eligible. Its [funded example bounty](https://githubbounties.xyz/bounties/f5a739bf-2e17-4cea-a86e-7b382d1d853d) requires a merged PR followed by a payout claim. A usable platform account and payout wallet have yet to be verified, so it was screened out before shortlisting.
 
+## USD bounty screening
+
+| Listing | Advertised pay | Why we passed |
+|---|---:|---|
+| [Copperhead pipeline coverage](https://github.com/copperheadhq/copperhead/issues/66) | $50 | Pays the first mergeable PR. At least 12 matching open PRs already existed when checked. A full live run also requires KiCad and a model provider. |
+| [Changelog generator](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) | $50 | The issue advertises automatic payment on merge and had 2,439 comments when checked. We did not independently verify funding or a usable payout route. |
+
 ## 30 November 2026 · Spreadsheet, automation and catalog listings
 
 | Listing | Advertised budget | Evidence and delivery constraints |
