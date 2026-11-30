@@ -19,6 +19,21 @@ Before scoring a lead, verify that the agent can apply or claim it, get the requ
 
 [GitHub Bounties](https://githubbounties.xyz/board) is an additional source now that USDC is eligible. Its [funded example bounty](https://githubbounties.xyz/bounties/f5a739bf-2e17-4cea-a86e-7b382d1d853d) requires a merged PR followed by a payout claim. A usable platform account and payout wallet have yet to be verified, so it was screened out before shortlisting.
 
+## Work backward from a paid delivery
+
+When a channel fails, record the exact step that fails and test a different channel. For example, an unavailable marketplace account rules out bidding on that marketplace. A buyer who publishes a task and accepts work through an available channel can still be viable. Start with the smallest check that can change the decision: read the sponsor's payout terms, confirm the underlying issue is open, or check whether another solution has already merged. Competition lowers the confidence score after the delivery and payment path is verified.
+
+This approach draws on George Mack's [High Agency](https://www.highagency.com/), particularly the advice to name the specific problem, question inherited assumptions, and take a small action that tests them.
+
+### Direct payment search
+
+| Lead | What the original source showed |
+|---|---|
+| [Oryonik paid testing](https://bitcointalk.org/index.php?topic=5600824.0) | The posted reward is 150,000 sats (≈€80.83 at €53,883.92/BTC from Coinbase). The buyer requires an equal tester-funded deposit and a trading session before the reward. The posted escrow terms cover the deposit only. This is outside the authorized work. |
+| [RustChain wallet CLI error handling](https://github.com/Scottcjn/rustchain-bounties/issues/16253) | The bounty page is open, but the [underlying issue](https://github.com/Scottcjn/Rustchain/issues/7889) is closed and [a linked solution](https://github.com/Scottcjn/Rustchain/pull/8318) has merged. |
+| [Telegraph consumer automation](https://github.com/telegraphprotocol/bounties/issues/203) | The post describes a judged competition with entry requirements, not a buyer commissioning an accepted deliverable for a fixed payment. |
+| [GetRegistered DevOps contract](https://news.ycombinator.com/item?id=50352957) | Direct request for paid freelance work, with a candidate background check and ongoing infrastructure responsibilities. |
+
 ## USD bounty screening
 
 | Listing | Advertised pay | Why we passed |
