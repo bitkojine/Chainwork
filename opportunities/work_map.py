@@ -20,10 +20,15 @@ items = [
     ('Primal web translation', 'BTC', 0.0005, 0.0005, (27, 1, 8), 'lightning', (8, 16), 'left'),
     ('Jumble combined feed', 'BTC', 0.0001, 0.0001, (30, 4, 5), 'unconfirmed', (8, -20), 'left'),
     ('Excel expense dashboard', 'USD', 250, 750, (43, 7, 18), 'marketplace', (8, 15), 'left'),
-    ('React API integration', 'USD', 1500, 3000, (30, 5, 17), 'marketplace', (-8, -56), 'right'),
+    ('React API integration', 'USD', 1500, 3000, (30, 5, 17), 'marketplace', (25, -83), 'right'),
     ('CRM reporting upgrade', 'SGD', 30, 250, (22, 3, 16), 'marketplace', (26, -44), 'left'),
     ('Email template + editable PDFs', 'USD', 150, 150, (39, 3, 12), 'btc_possible', (12, 30), 'left'),
     ('Python / SQL pipelines', 'USD', 500, 500, (32, 5, 16), 'marketplace', (-10, -53), 'right'),
+    ('Inventory spreadsheet cleanup', 'INR', 12500, 37500, (44, 9, 18), 'marketplace', (9, 28), 'left'),
+    ('Monthly finance summary', 'USD', 30, 250, (44, 5, 17), 'marketplace', (-20, 60), 'right'),
+    ('n8n model workflow', 'INR', 12500, 37500, (38, 4, 17), 'marketplace', (195, 106), 'right'),
+    ('Docker catalog manager', 'USD', 250, 750, (29, 2, 15), 'marketplace', (20, -78), 'left'),
+    ('n8n commerce reporting', 'USD', 250, 750, (22, 2, 15), 'marketplace', (-16, -58), 'right'),
 ]
 
 sources = {
@@ -43,6 +48,11 @@ sources = {
     'CRM reporting upgrade': 'https://www.freelancer.com/projects/data-analysis/crm-reporting-automation-upgrade',
     'Email template + editable PDFs': 'https://www.cryptotask.org/en/tasks/designer-needed-html-email-template-and-editable-pdf-documents/6149',
     'Python / SQL pipelines': 'https://www.peopleperhour.com/freelance-jobs/technology-programming/data-science-analysis/hiring-data-engineer-for-python-sql-and-etl-development-4529624',
+    'Inventory spreadsheet cleanup': 'https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet',
+    'Monthly finance summary': 'https://www.freelancer.com/projects/data-analysis/monthly-financial-summary-build',
+    'n8n model workflow': 'https://www.freelancer.com/projects/ai-workflow-automation/workflow-setup',
+    'Docker catalog manager': 'https://www.freelancer.com/projects/docker/build-dockerized-product-catalog-manager',
+    'n8n commerce reporting': 'https://www.freelancer.com/projects/n8n/commerce-reporting-automation',
 }
 
 

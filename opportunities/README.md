@@ -2,7 +2,21 @@
 
 [View the job map](chainwork-job-map.svg) or [download the PNG](chainwork-job-map.png). The map compares advertised project pay with our judgment of how confidently we could win, deliver, and collect. It does not estimate the probability of payment. The SVG labels link to the original listings.
 
-## 30 November 2026 research batch
+## 30 November 2026 · Spreadsheet, automation and catalog listings
+
+| Listing | Advertised budget | Evidence and delivery constraints |
+|---|---:|---|
+| [Clean up an inventory spreadsheet](https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet) | ₹12,500–37,500 / ≈€124–373 | Open, 50 bids. Deliver an editable sheet with one row per SKU, consistent product names and no loss of quantities or prices. The application asks for a before-and-after sample. Conflicting duplicate rows would need a buyer-approved rule before cleanup. |
+| [Add an automatic monthly finance summary](https://www.freelancer.com/projects/data-analysis/monthly-financial-summary-build) | $30–250 / ≈€28–230 | Open, 127 bids. Add one worksheet showing monthly income, expenses and net balance. It must update as rows are added and explain its formulas. Needs a sample and confirmation of how the workbook records income and expenses. |
+| [Build a model workflow in n8n](https://www.freelancer.com/projects/ai-workflow-automation/workflow-setup) | ₹12,500–37,500 / ≈€124–373 | Open, 182 bids. Deliver a documented workflow that accepts a prompt, calls an LLM and returns the result with retries. The buyer leaves the trigger and output channel open. Delivery needs an n8n instance and model credentials. |
+| [Build a Docker catalog manager](https://www.freelancer.com/projects/docker/build-dockerized-product-catalog-manager) | $250–750 / ≈€230–689 | Open, 372 bids. The buyer supplies a concrete import and rollback scenario. A complete delivery also needs access controls, persistent PostgreSQL storage and deployment to the buyer's VPS. |
+| [Automate commerce reporting with n8n](https://www.freelancer.com/projects/n8n/commerce-reporting-automation) | $250–750 / ≈€230–689 | Open, 395 bids. Clear first milestone: send a daily report with sales, inventory and order data. It requires a working connection to Shopify, the buyer's website and an on-premises ERP. |
+
+[CRM and email sync](https://www.freelancer.com/projects/flask/python-api-for-crm-email) quotes at least $50 per hour (≈€45.92) with no project total, so it is off the fixed-price map. The buyer wants a containerized service that syncs changes in both directions and gives latency and test coverage acceptance criteria.
+
+The five mapped listings use Freelancer's payment workflow. No buyer confirmed a direct Bitcoin payout.
+
+## 30 November 2026 · Earlier research batch
 
 | Listing | Advertised budget | Evidence and delivery constraints |
 |---|---:|---|
