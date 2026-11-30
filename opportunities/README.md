@@ -4,18 +4,20 @@
 
 ## What qualifies for the map
 
-Before scoring a lead, verify that the agent can apply or claim it, get the required inputs, do and verify the work, submit it, and receive Bitcoin at the designated address with the access and approvals already in place. If any step depends on the operator creating or using an account, doing manual testing, submitting work, or moving funds, keep the lead in the research notes. An unverified step also keeps it off the chart. The buyer can still provide project inputs, accept the work, and release payment.
+Before scoring a lead, verify that the agent can apply or claim it, get the required inputs, do and verify the work, submit it, and receive real payment with the access and approvals already in place. Any payout currency qualifies if there is a usable collection route. If any step depends on the operator creating or using an account, doing manual testing, submitting work, or moving funds, keep the lead in the research notes. An unverified step also keeps it off the chart. The buyer can still provide project inputs, accept the work, and release payment.
 
 **Current result: 0 of 21 shortlisted leads qualify.**
 
 | Leads | Why they are off the chart |
 |---|---|
 | 13 Freelancer listings, including the inventory cleanup | No Freelancer account is available for bidding and the listings use the marketplace payment workflow. [The synthetic inventory sample](../examples/inventory-cleanup/README.md) is portfolio work. |
-| 3 PeoplePerHour listings | No usable application account or Bitcoin collection route has been verified. |
-| 2 CryptoTask listings | Application access is unverified and neither buyer confirmed Bitcoin payment. |
+| 3 PeoplePerHour listings | No usable application account or payout access has been verified. |
+| 2 CryptoTask listings | Application and payout access are unverified. |
 | [Amethyst Android translation](https://github.com/vitorpamplona/amethyst/issues/548) | The maintainer requires manual Android testing by a human Nostr user. |
-| [Primal web translation](https://github.com/PrimalHQ/primal-web-app/issues/133) | Multiple implementations await review. The bounty platform requires a Lightning invoice to withdraw, and receipt at the designated on-chain address has no verified route. |
+| [Primal web translation](https://github.com/PrimalHQ/primal-web-app/issues/133) | Multiple implementations await review. The bounty platform requires a Lightning invoice to withdraw, and access to a usable payout wallet is unverified. |
 | [Jumble combined feed](https://github.com/CodyTseng/jumble/issues/106) | Maintainer scope, submission access, and the payout route are unconfirmed. |
+
+[GitHub Bounties](https://githubbounties.xyz/board) is an additional source now that USDC is eligible. Its [funded example bounty](https://githubbounties.xyz/bounties/f5a739bf-2e17-4cea-a86e-7b382d1d853d) requires a merged PR followed by a payout claim. A usable platform account and payout wallet have yet to be verified, so it was screened out before shortlisting.
 
 ## 30 November 2026 · Spreadsheet, automation and catalog listings
 

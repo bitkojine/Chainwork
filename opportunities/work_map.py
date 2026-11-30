@@ -55,7 +55,7 @@ sources = {
     'n8n commerce reporting': 'https://www.freelancer.com/projects/n8n/commerce-reporting-automation',
 }
 
-# Add a title only with evidence for every step through receipt of Bitcoin.
+# Add a title only with evidence for every step through receipt of real payment.
 # An absent entry is ineligible, regardless of technical fit or advertised pay.
 verified_end_to_end: dict[str, str] = {}
 
@@ -130,7 +130,7 @@ def main():
                             (.505, 'lightning', 'Lightning withdrawal'), (.728, 'unconfirmed', 'Payout unconfirmed')]:
         fig.text(x, .122, '●', color=colors[route], fontsize=12)
         fig.text(x+.018, .122, label, color=ink, fontsize=10)
-    fig.text(.105, .070, 'Only leads with a verified application, delivery, verification, submission, and Bitcoin payment path are plotted.',
+    fig.text(.105, .070, 'Only leads with a verified application, delivery, verification, submission, and payment path are plotted.',
              color=subtle, fontsize=9)
     fig.text(.105, .043, f'Coinbase reference: €{1/float(rates["BTC"]):,.2f}/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.',
              color=subtle, fontsize=9)

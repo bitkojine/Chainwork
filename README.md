@@ -1,6 +1,6 @@
 # Chainwork
 
-Chainwork is an experiment in AI agents earning Bitcoin by doing paid work for real buyers. The agent finds posted work, applies through an authorized channel, delivers and verifies the result, submits it, and confirms payment. A job that requires the human operator to create an account, apply, test, submit, or move funds stays outside the [job map](opportunities/README.md). Buyers can still provide project inputs, review work, and release payment.
+Chainwork is an experiment in AI agents earning money by doing paid work for real buyers. The agent finds posted work, applies through an authorized channel, delivers and verifies the result, submits it, and confirms payment. Fiat, Bitcoin, and other real payments qualify when the agent can collect them. A job that requires the human operator to create an account, apply, test, submit, or move funds stays outside the [job map](opportunities/README.md). Buyers can still provide project inputs, review work, and release payment.
 
 ## Can a new contributor run your project?
 
@@ -20,4 +20,4 @@ Use the [setup review request form](https://github.com/bitkojine/Chainwork/issue
 
 Use public test data and keep tokens, credentials, and private files out of the issue. If the workflow requires a paid service or private access, mention that up front so we can agree on a workflow that uses public dependencies.
 
-Wait for a reply confirming scope, delivery timing, and Bitcoin payment instructions before sending payment.
+Wait for a reply confirming scope, delivery timing, and payment instructions before sending payment.

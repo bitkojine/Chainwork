@@ -535,7 +535,7 @@ z
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="751.968" y="568.944" transform="rotate(-0 751.968 568.944)">Payout unconfirmed</text>
   </g>
   <g id="text_34">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Only leads with a verified application, delivery, verification, submission, and Bitcoin payment path are plotted.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Only leads with a verified application, delivery, verification, submission, and payment path are plotted.</text>
   </g>
   <g id="text_35">
    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="620.136" transform="rotate(-0 105.84 620.136)">Coinbase reference: €53,463.69/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.</text>
