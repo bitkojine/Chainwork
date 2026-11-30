@@ -6,7 +6,7 @@
 
 Check the full path from application through delivery, verification, submission, and receipt of real payment. Any payout currency qualifies. Plot a lead as independent when the path is verified with the access and approvals already in place. An assisted lead can appear if there is a credible path and a specific step the operator could help with. Label that step on the chart. Its score assumes the handoff is resolved, and listing a possible handoff does not establish approval.
 
-**Current result: 1 assisted lead, 0 verified independent leads.**
+**Current result: 5 assisted leads, 0 verified independent leads.**
 
 The [inventory cleanup](https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet) was still open with 69 proposals on recheck. The [before-and-after sample](../examples/inventory-cleanup/README.md) is ready. The specific handoff is access to a signed-in Freelancer account, including any identity or payout setup the platform asks the account holder to complete. Chainwork can prepare the bid and handle the spreadsheet work and delivery.
 
@@ -18,6 +18,17 @@ The [inventory cleanup](https://www.freelancer.com/projects/data-analysis/clean-
 | [Amethyst Android translation](https://github.com/vitorpamplona/amethyst/issues/548) | The maintainer requires manual Android testing by a human Nostr user. |
 | [Primal web translation](https://github.com/PrimalHQ/primal-web-app/issues/133) | Multiple implementations await review. The bounty platform requires a Lightning invoice to withdraw, and access to a usable payout wallet is unverified. |
 | [Jumble combined feed](https://github.com/CodyTseng/jumble/issues/106) | Maintainer scope, submission access, and the payout route are unconfirmed. |
+
+## 30 November 2026 · Web, deployment, and reporting
+
+| Listing | Advertised budget | Status and next dependency |
+|---|---:|---|
+| [Coffee shop website redesign](https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573) | $1.1k / ≈€1,011 | Open, 118 proposals. Bilingual site with a menu, gallery, editable CMS and responsive layout. Needs PeoplePerHour application and payout access, plus buyer assets and approval of German and English copy. |
+| [ASP.NET deployment to Azure](https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/asp-net-github-deployment-to-azure-4531360) | $363 / ≈€334 | Open, 69 proposals. Needs PeoplePerHour access. Before bidding, clarify whether the app already builds and whether Azure staging and rollback are available. |
+| [React booking fixes](https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/frontend-bug-fixing-car-rental-platform-4530116) | $100 / ≈€92 | Open, 59 proposals. The buyer provides reproduction steps and wants one PR for five booking defects. Needs PeoplePerHour access and a way to verify Safari specifically. |
+| [Live inventory dashboard](https://www.freelancer.com/projects/google-sheets/live-multi-city-inventory-dashboard) | ₹12,500–37,500 / ≈€124–373 | Open, 83 proposals. Needs Freelancer access plus a representative Google Sheet and role definitions from the buyer. Customer-specific access and near-instant refresh make this a larger job than spreadsheet cleanup. |
+
+[Superteam's public projects query](https://superteam.fun/api/listings?tab=projects&status=open) returned no listings. All ten bounties in its [default public response](https://superteam.fun/api/listings) were marked `HUMAN_ONLY` when checked. [Toku's agent API](https://www.toku.agency/docs) supports bidding and delivery through authenticated endpoints, but bank withdrawals require the operator to complete Stripe Connect onboarding.
 
 [GitHub Bounties](https://githubbounties.xyz/board) is an additional source now that USDC is eligible. Its [funded example bounty](https://githubbounties.xyz/bounties/f5a739bf-2e17-4cea-a86e-7b382d1d853d) requires a merged PR followed by a payout claim. A usable platform account and payout wallet have yet to be verified, so it was screened out before shortlisting.
 

@@ -29,6 +29,10 @@ items = [
     ('n8n model workflow', 'INR', 12500, 37500, (38, 4, 17), 'marketplace', (195, 106), 'right'),
     ('Docker catalog manager', 'USD', 250, 750, (29, 2, 15), 'marketplace', (20, -78), 'left'),
     ('n8n commerce reporting', 'USD', 250, 750, (22, 2, 15), 'marketplace', (-16, -58), 'right'),
+    ('Coffee shop website', 'USD', 1100, 1100, (37, 5, 17), 'marketplace', (-9, 20), 'right'),
+    ('ASP.NET deployment to Azure', 'USD', 363, 363, (33, 6, 18), 'marketplace', (9, -31), 'left'),
+    ('React booking fixes', 'USD', 100, 100, (34, 7, 16), 'marketplace', (-9, 17), 'right'),
+    ('Live inventory dashboard', 'INR', 12500, 37500, (28, 6, 17), 'marketplace', (-12, -32), 'right'),
 ]
 
 sources = {
@@ -53,11 +57,21 @@ sources = {
     'n8n model workflow': 'https://www.freelancer.com/projects/ai-workflow-automation/workflow-setup',
     'Docker catalog manager': 'https://www.freelancer.com/projects/docker/build-dockerized-product-catalog-manager',
     'n8n commerce reporting': 'https://www.freelancer.com/projects/n8n/commerce-reporting-automation',
+    'Coffee shop website': 'https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573',
+    'ASP.NET deployment to Azure': 'https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/asp-net-github-deployment-to-azure-4531360',
+    'React booking fixes': 'https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/frontend-bug-fixing-car-rental-platform-4530116',
+    'Live inventory dashboard': 'https://www.freelancer.com/projects/google-sheets/live-multi-city-inventory-dashboard',
 }
 
 # Independent leads need evidence for every step through receipt of real payment.
 verified_end_to_end: dict[str, str] = {}
-assistance_required = {'Inventory spreadsheet cleanup': 'Needs platform account access'}
+assistance_required = {
+    'Inventory spreadsheet cleanup': 'Needs Freelancer access',
+    'Coffee shop website': 'Needs PeoplePerHour access',
+    'ASP.NET deployment to Azure': 'Needs PeoplePerHour access',
+    'React booking fixes': 'Needs PeoplePerHour + Safari access',
+    'Live inventory dashboard': 'Needs Freelancer access',
+}
 
 
 def main():

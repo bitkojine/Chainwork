@@ -447,8 +447,8 @@ L 947.52 330.48
 " clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #68736b; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
    <g id="LineCollection_1">
-    <path d="M 532.921348 252.9144
-L 669.421116 252.9144
+    <path d="M 532.907291 252.9144
+L 669.407059 252.9144
 " clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
    </g>
    <g id="line2d_50">
@@ -458,16 +458,35 @@ L 0 -3
 " style="stroke: #355f91; stroke-opacity: 0.42"/>
     </defs>
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="532.921348" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
+     <use xlink:href="#m83afda1a67" x="532.907291" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
     </g>
    </g>
    <g id="line2d_51">
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="669.421116" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
+     <use xlink:href="#m83afda1a67" x="669.407059" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
     </g>
    </g>
+   <g id="LineCollection_2">
+    <path d="M 532.907291 326.7864
+L 669.407059 326.7864
+" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
+   </g>
    <g id="line2d_52">
-    <path d="M 619.043113 252.9144
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m83afda1a67" x="532.907291" y="326.7864" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
+    </g>
+   </g>
+   <g id="line2d_53">
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m83afda1a67" x="669.407059" y="326.7864" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
+    </g>
+   </g>
+   <g id="line2d_54">
+    <path d="M 619.029056 252.9144
+" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 619.029056 326.7864
 " clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
@@ -517,59 +536,133 @@ z
 " style="stroke: #fffdf8; stroke-width: 1.5"/>
     </defs>
     <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="619.043113" y="252.9144" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+     <use xlink:href="#m92cf1b09a5" x="619.029056" y="252.9144" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m92cf1b09a5" x="793.186023" y="297.2376" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m92cf1b09a5" x="655.437526" y="304.6248" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m92cf1b09a5" x="495.253665" y="304.6248" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#pbd23a646ec)">
+     <use xlink:href="#m92cf1b09a5" x="619.029056" y="326.7864" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_21">
     <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.043113 216.925322)">Inventory spreadsheet cleanup</text>
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.029056 216.925322)">Inventory spreadsheet cleanup</text>
     </a>
     <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.043113 227.480619)">€124–373</text>
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.029056 227.480619)">€124–373</text>
     </a>
     <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.043113 238.035915)">Needs platform account access</text>
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.029056 238.035915)">Needs Freelancer access</text>
+    </a>
+   </g>
+   <g id="text_22">
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(689.735804 269.248522)">Coffee shop website</text>
+    </a>
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(751.644742 279.803819)">€1,011</text>
+    </a>
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(649.674601 290.359115)">Needs PeoplePerHour access</text>
+    </a>
+   </g>
+   <g id="patch_11">
+    <path d="M 688.709251 317.831539
+Q 673.001439 311.596546 657.293627 305.361553
+" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/asp-net-github-deployment-to-azure-4531360">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(664.437526 327.635722)">ASP.NET deployment to Azure</text>
+    </a>
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/asp-net-github-deployment-to-azure-4531360">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(664.437526 338.191019)">€334</text>
+    </a>
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/asp-net-github-deployment-to-azure-4531360">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(664.437526 348.746315)">Needs PeoplePerHour access</text>
+    </a>
+   </g>
+   <g id="text_24">
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/frontend-bug-fixing-car-rental-platform-4530116">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(395.42754 279.635722)">React booking fixes</text>
+    </a>
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/frontend-bug-fixing-car-rental-platform-4530116">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(468.50229 290.191019)">€92</text>
+    </a>
+    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/frontend-bug-fixing-car-rental-platform-4530116">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(311.054743 300.746315)">Needs PeoplePerHour + Safari access</text>
+    </a>
+   </g>
+   <g id="patch_12">
+    <path d="M 587.610002 340.91072
+Q 602.408637 334.258048 617.207272 327.605376
+" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <a xlink:href="https://www.freelancer.com/projects/google-sheets/live-multi-city-inventory-dashboard">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(488.663306 350.797322)">Live inventory dashboard</text>
+    </a>
+    <a xlink:href="https://www.freelancer.com/projects/google-sheets/live-multi-city-inventory-dashboard">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(560.959181 361.352619)">€124–373</text>
+    </a>
+    <a xlink:href="https://www.freelancer.com/projects/google-sheets/live-multi-city-inventory-dashboard">
+     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(492.059259 371.907915)">Needs Freelancer access</text>
     </a>
    </g>
   </g>
-  <g id="text_22">
+  <g id="text_26">
    <text style="font-weight: 700; font-size: 33px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="105.84" y="34.344" transform="rotate(-0 105.84 34.344)">The Chainwork job map</text>
   </g>
-  <g id="text_23">
+  <g id="text_27">
    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="68.04" transform="rotate(-0 106.848 68.04)">How much does it pay?  Can I win, deliver, and collect?</text>
   </g>
-  <g id="text_24">
+  <g id="text_28">
    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="106.92" transform="rotate(-0 106.848 106.92)">30 NOV 2026   •   INDEPENDENT AND ASSISTED LEADS</text>
   </g>
-  <g id="text_25">
+  <g id="text_29">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #355f91" x="105.84" y="568.944" transform="rotate(-0 105.84 568.944)">●</text>
   </g>
-  <g id="text_26">
+  <g id="text_30">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="123.984" y="568.944" transform="rotate(-0 123.984 568.944)">Fiat marketplace</text>
   </g>
-  <g id="text_27">
+  <g id="text_31">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a24b10" x="306.432" y="568.944" transform="rotate(-0 306.432 568.944)">●</text>
   </g>
-  <g id="text_28">
+  <g id="text_32">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="324.576" y="568.944" transform="rotate(-0 324.576 568.944)">Bitcoin possible</text>
   </g>
-  <g id="text_29">
+  <g id="text_33">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #884c95" x="509.04" y="568.944" transform="rotate(-0 509.04 568.944)">●</text>
   </g>
-  <g id="text_30">
+  <g id="text_34">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="527.184" y="568.944" transform="rotate(-0 527.184 568.944)">Lightning withdrawal</text>
   </g>
-  <g id="text_31">
+  <g id="text_35">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #676c70" x="733.824" y="568.944" transform="rotate(-0 733.824 568.944)">●</text>
   </g>
-  <g id="text_32">
+  <g id="text_36">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="751.968" y="568.944" transform="rotate(-0 751.968 568.944)">Payout unconfirmed</text>
   </g>
-  <g id="text_33">
+  <g id="text_37">
    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Assisted leads label the handoff. Their confidence score assumes that step is resolved.</text>
   </g>
-  <g id="text_34">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="620.136" transform="rotate(-0 105.84 620.136)">Coinbase reference: €53,911.51/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.</text>
+  <g id="text_38">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="620.136" transform="rotate(-0 105.84 620.136)">Coinbase reference: €53,836.38/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.</text>
   </g>
  </g>
  <defs>
