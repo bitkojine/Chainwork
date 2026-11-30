@@ -13,13 +13,20 @@ items = [
     ('Author website', 'USD', 200, 200, (43, 9, 13), 'btc_possible', (9, 15), 'left'),
     ('Basic CRM app', 'EUR', 100, 100, (35, 5, 16), 'marketplace', (-8, 8), 'right'),
     ('Booking dashboard', 'INR', 12500, 37500, (31, 4, 16), 'marketplace', (0, -24), 'center'),
-    ('Property document sorting', 'USD', 250, 750, (31, 4, 17), 'marketplace', (-8, 19), 'right'),
+    ('Property document sorting', 'USD', 250, 750, (31, 4, 17), 'marketplace', (10, 14), 'left'),
     ('Zoho → Monday migration', 'GBP', 500, 500, (27, 8, 24), 'marketplace', (8, 18), 'left'),
     ('Warehouse inventory app', 'INR', 25000, 100000, (25, 4, 16), 'marketplace', (8, -17), 'left'),
     ('Amethyst Android translation', 'BTC', 0.001, 0.001, (16, 5, 10), 'btc_possible', (9, 15), 'left'),
     ('Primal web translation', 'BTC', 0.0005, 0.0005, (27, 1, 8), 'lightning', (8, 16), 'left'),
     ('Jumble combined feed', 'BTC', 0.0001, 0.0001, (30, 4, 5), 'unconfirmed', (8, -20), 'left'),
+    ('Excel expense dashboard', 'USD', 250, 750, (43, 7, 18), 'marketplace', (8, 15), 'left'),
+    ('React API integration', 'USD', 1500, 3000, (30, 5, 17), 'marketplace', (-8, -56), 'right'),
+    ('CRM reporting upgrade', 'SGD', 30, 250, (22, 3, 16), 'marketplace', (26, -44), 'left'),
+    ('Email template + editable PDFs', 'USD', 150, 150, (39, 3, 12), 'btc_possible', (12, 30), 'left'),
+    ('Python / SQL pipelines', 'USD', 500, 500, (32, 5, 16), 'marketplace', (-10, -53), 'right'),
 ]
+
+latest_batch = {item[0] for item in items[-5:]}
 
 sources = {
     'CSV cleanup / SQLite': 'https://www.freelancer.com/projects/sqlite/simple-python-sqlite-etl-pipeline',
@@ -33,6 +40,11 @@ sources = {
     'Amethyst Android translation': 'https://github.com/vitorpamplona/amethyst/issues/548',
     'Primal web translation': 'https://github.com/PrimalHQ/primal-web-app/issues/133',
     'Jumble combined feed': 'https://github.com/CodyTseng/jumble/issues/106',
+    'Excel expense dashboard': 'https://www.freelancer.com/projects/data-visualization/interactive-excel-expense-dashboard',
+    'React API integration': 'https://www.freelancer.com/projects/api-integration/react-frontend-api-integration-40841974',
+    'CRM reporting upgrade': 'https://www.freelancer.com/projects/data-analysis/crm-reporting-automation-upgrade',
+    'Email template + editable PDFs': 'https://www.cryptotask.org/en/tasks/designer-needed-html-email-template-and-editable-pdf-documents/6149',
+    'Python / SQL pipelines': 'https://www.peopleperhour.com/freelance-jobs/technology-programming/data-science-analysis/hiring-data-engineer-for-python-sql-and-etl-development-4529624',
 }
 
 
@@ -47,13 +59,13 @@ def main():
     fig = plt.figure(figsize=(14, 9), facecolor=paper)
     ax = fig.add_axes((.105, .205, .835, .57), facecolor=paper)
     ax.set_xscale('log')
-    ax.set(xlim=(4, 1550), ylim=(0, 100))
+    ax.set(xlim=(4, 3500), ylim=(0, 100))
     ax.add_patch(Rectangle((4, 50), 96, 50, facecolor='#f1f6f9', zorder=0))
-    ax.add_patch(Rectangle((100, 50), 1450, 50, facecolor='#edf5e9', zorder=0))
+    ax.add_patch(Rectangle((100, 50), 3400, 50, facecolor='#edf5e9', zorder=0))
     ax.add_patch(Rectangle((4, 0), 96, 50, facecolor='#f6f3eb', zorder=0))
-    ax.add_patch(Rectangle((100, 0), 1450, 50, facecolor='#faf0e8', zorder=0))
-    ax.set_xticks([5, 10, 25, 50, 100, 200, 500, 1000],
-                  ['€5', '€10', '€25', '€50', '€100', '€200', '€500', '€1,000'])
+    ax.add_patch(Rectangle((100, 0), 3400, 50, facecolor='#faf0e8', zorder=0))
+    ax.set_xticks([5, 10, 25, 50, 100, 200, 500, 1000, 3000],
+                  ['€5', '€10', '€25', '€50', '€100', '€200', '€500', '€1,000', '€3,000'])
     ax.xaxis.set_minor_formatter(NullFormatter())
     ax.set_yticks(range(0, 101, 25))
     ax.tick_params(color='#9a9b90', labelcolor=subtle, length=4)
@@ -62,8 +74,8 @@ def main():
         side.set_color('#babdb3')
     ax.axvline(100, color='#68736b', linewidth=1.3)
     ax.axhline(50, color='#68736b', linewidth=1.3)
-    for x, y, ha, label in [(4.45, 95, 'left', 'SMALL JOBS'), (1380, 95, 'right', 'BEST FIT'),
-                           (4.45, 4, 'left', 'LOW RETURN'), (1380, 4, 'right', 'BIGGER BETS')]:
+    for x, y, ha, label in [(4.45, 95, 'left', 'SMALL JOBS'), (3150, 95, 'right', 'BEST FIT'),
+                           (4.45, 4, 'left', 'LOW RETURN'), (3150, 4, 'right', 'BIGGER BETS')]:
         ax.text(x, y, label, ha=ha, va='center', fontsize=9, fontweight='bold', color=subtle)
     for title, currency, low, high, parts, route, offset, align in items:
         rate = float(rates[currency]) if currency != 'EUR' else 1
@@ -75,6 +87,7 @@ def main():
             ax.errorbar(amount, score, xerr=[[amount-low], [high-amount]], color=color,
                         alpha=.42, linewidth=1.4, capsize=3, zorder=2)
         ax.scatter(amount, score, s=65 if route != 'marketplace' else 48,
+                   marker='D' if title in latest_batch else 'o',
                    c=color, edgecolors=paper, linewidth=1.5, zorder=3)
         pay = f'€{low:,.0f}–{high:,.0f}' if low != high else f'€{amount:,.0f}'
         if currency == 'BTC':
@@ -82,6 +95,8 @@ def main():
         annotation = ax.annotate(
             f'{title}\n{pay}', (amount, score), xytext=offset, textcoords='offset points',
             ha=align, va='center', color=ink, fontsize=9.3, linespacing=1.22, zorder=4,
+            arrowprops={'arrowstyle': '-', 'color': color, 'alpha': .45, 'lw': .7}
+            if abs(offset[1]) >= 30 else None,
         )
         annotation.set_url(sources[title])
 
@@ -96,7 +111,7 @@ def main():
                             (.505, 'lightning', 'Lightning withdrawal'), (.728, 'unconfirmed', 'Payout unconfirmed')]:
         fig.text(x, .122, '●', color=colors[route], fontsize=12)
         fig.text(x+.018, .122, label, color=ink, fontsize=10)
-    fig.text(.105, .070, 'Confidence is a judgment score: delivery /45 + winning /30 + collection /25. It is not a probability.',
+    fig.text(.105, .070, 'Diamonds mark new leads. Confidence is a judgment score: delivery /45 + winning /30 + collection /25.',
              color=subtle, fontsize=9)
     fig.text(.105, .043, f'Coinbase reference: €{1/float(rates["BTC"]):,.2f}/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.',
              color=subtle, fontsize=9)
