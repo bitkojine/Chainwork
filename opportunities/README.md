@@ -1,6 +1,21 @@
 # Chainwork opportunity research
 
-[View the job map](chainwork-job-map.svg) or [download the PNG](chainwork-job-map.png). The map compares advertised project pay with our judgment of how confidently we could win, deliver, and collect. It does not estimate the probability of payment. The SVG labels link to the original listings.
+[View the job map](chainwork-job-map.svg) or [download the PNG](chainwork-job-map.png). The horizontal axis is advertised pay. The vertical axis is the agent's confidence in winning, delivering, and collecting. Eligible leads get a judgment score based on delivery (45 points), winning (30), and collection (25). The SVG labels link to the original listings.
+
+## What qualifies for the map
+
+Before scoring a lead, verify that the agent can apply or claim it, get the required inputs, do and verify the work, submit it, and receive Bitcoin at the designated address with the access and approvals already in place. If any step depends on the operator creating or using an account, doing manual testing, submitting work, or moving funds, keep the lead in the research notes. An unverified step also keeps it off the chart. The buyer can still provide project inputs, accept the work, and release payment.
+
+**Current result: 0 of 21 shortlisted leads qualify.**
+
+| Leads | Why they are off the chart |
+|---|---|
+| 13 Freelancer listings, including the inventory cleanup | No Freelancer account is available for bidding and the listings use the marketplace payment workflow. [The synthetic inventory sample](../examples/inventory-cleanup/README.md) is portfolio work. |
+| 3 PeoplePerHour listings | No usable application account or Bitcoin collection route has been verified. |
+| 2 CryptoTask listings | Application access is unverified and neither buyer confirmed Bitcoin payment. |
+| [Amethyst Android translation](https://github.com/vitorpamplona/amethyst/issues/548) | The maintainer requires manual Android testing by a human Nostr user. |
+| [Primal web translation](https://github.com/PrimalHQ/primal-web-app/issues/133) | Multiple implementations await review. The bounty platform requires a Lightning invoice to withdraw, and receipt at the designated on-chain address has no verified route. |
+| [Jumble combined feed](https://github.com/CodyTseng/jumble/issues/106) | Maintainer scope, submission access, and the payout route are unconfirmed. |
 
 ## 30 November 2026 · Spreadsheet, automation and catalog listings
 

@@ -446,258 +446,6 @@ L 505.777092 145.8
 L 947.52 330.48
 " clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #68736b; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
-   <g id="LineCollection_1">
-    <path d="M 209.11827 278.7696
-L 345.618038 278.7696
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_50">
-    <defs>
-     <path id="m83afda1a67" d="M 0 3
-L 0 -3
-" style="stroke: #355f91; stroke-opacity: 0.42"/>
-    </defs>
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="209.11827" y="278.7696" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_51">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="345.618038" y="278.7696" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_2">
-    <path d="M 269.463156 263.9952
-L 532.90048 263.9952
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_52">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="269.463156" y="263.9952" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_53">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="532.90048" y="263.9952" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_3">
-    <path d="M 532.90048 326.7864
-L 669.400248 326.7864
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_54">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="532.90048" y="326.7864" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_55">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="669.400248" y="326.7864" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_4">
-    <path d="M 609.055362 323.0928
-L 745.55513 323.0928
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_56">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="609.055362" y="323.0928" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_57">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="745.55513" y="323.0928" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_5">
-    <path d="M 619.022245 348.948
-L 791.265776 348.948
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_58">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="619.022245" y="348.948" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_59">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="791.265776" y="348.948" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_6">
-    <path d="M 609.055362 263.9952
-L 745.55513 263.9952
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_60">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="609.055362" y="263.9952" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_61">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="745.55513" y="263.9952" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_7">
-    <path d="M 831.676896 323.0928
-L 917.798661 323.0928
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_62">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="831.676896" y="323.0928" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_63">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="917.798661" y="323.0928" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_8">
-    <path d="M 313.917711 363.7224
-L 577.355035 363.7224
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_64">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="313.917711" y="363.7224" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_65">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="577.355035" y="363.7224" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_9">
-    <path d="M 532.90048 252.9144
-L 669.400248 252.9144
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_66">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="532.90048" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_67">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="669.400248" y="252.9144" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_10">
-    <path d="M 345.618038 271.3824
-L 609.055362 271.3824
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_68">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="345.618038" y="271.3824" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_69">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="609.055362" y="271.3824" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_11">
-    <path d="M 532.90048 297.2376
-L 669.400248 297.2376
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_70">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="532.90048" y="297.2376" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_71">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="669.400248" y="297.2376" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_12">
-    <path d="M 609.055362 345.2544
-L 745.55513 345.2544
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_72">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="609.055362" y="345.2544" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_73">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="745.55513" y="345.2544" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="LineCollection_13">
-    <path d="M 609.055362 371.1096
-L 745.55513 371.1096
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4"/>
-   </g>
-   <g id="line2d_74">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="609.055362" y="371.1096" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_75">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m83afda1a67" x="745.55513" y="371.1096" style="fill: #355f91; fill-opacity: 0.42; stroke: #355f91; stroke-opacity: 0.42"/>
-    </g>
-   </g>
-   <g id="line2d_76">
-    <path d="M 295.240035 278.7696
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_77">
-    <path d="M 460.859514 263.9952
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_78">
-    <path d="M 619.022245 326.7864
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_79">
-    <path d="M 695.177127 323.0928
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_80">
-    <path d="M 732.869026 348.948
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_81">
-    <path d="M 695.177127 263.9952
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_82">
-    <path d="M 882.054899 323.0928
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_83">
-    <path d="M 505.31407 363.7224
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_84">
-    <path d="M 619.022245 252.9144
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_85">
-    <path d="M 537.014396 271.3824
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_86">
-    <path d="M 619.022245 297.2376
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_87">
-    <path d="M 695.177127 345.2544
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_88">
-    <path d="M 695.177127 371.1096
-" clip-path="url(#pbd23a646ec)" style="fill: none; stroke: #355f91; stroke-opacity: 0.42; stroke-width: 1.4; stroke-linecap: square"/>
-   </g>
    <g id="patch_7">
     <path d="M 105.84 515.16
 L 105.84 145.8
@@ -730,409 +478,66 @@ L 947.52 145.8
    <g id="text_20">
     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #555f62" x="934.429225" y="502.869037" transform="rotate(-0 934.429225 502.869037)">BIGGER BETS</text>
    </g>
-   <g id="PathCollection_1">
-    <defs>
-     <path id="m92cf1b09a5" d="M 0 3.464102
-C 0.91869 3.464102 1.799877 3.099102 2.44949 2.44949
-C 3.099102 1.799877 3.464102 0.91869 3.464102 0
-C 3.464102 -0.91869 3.099102 -1.799877 2.44949 -2.44949
-C 1.799877 -3.099102 0.91869 -3.464102 0 -3.464102
-C -0.91869 -3.464102 -1.799877 -3.099102 -2.44949 -2.44949
-C -3.099102 -1.799877 -3.464102 -0.91869 -3.464102 0
-C -3.464102 0.91869 -3.099102 1.799877 -2.44949 2.44949
-C -1.799877 3.099102 -0.91869 3.464102 0 3.464102
-z
-" style="stroke: #fffdf8; stroke-width: 1.5"/>
-    </defs>
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="295.240035" y="278.7696" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_2">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="460.859514" y="263.9952" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_3">
-    <defs>
-     <path id="md0249366d0" d="M 0 4.031129
-C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
-C 3.606384 2.094493 4.031129 1.069068 4.031129 0
-C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
-C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
-C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
-C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
-C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
-C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
-z
-" style="stroke: #fffdf8; stroke-width: 1.5"/>
-    </defs>
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#md0249366d0" x="581.330346" y="275.076" style="fill: #a24b10; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_4">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="505.777092" y="308.3184" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_5">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="619.022245" y="326.7864" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_6">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="695.177127" y="323.0928" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_7">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="728.18038" y="297.2376" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_8">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="732.869026" y="348.948" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_9">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#md0249366d0" x="427.977387" y="400.6584" style="fill: #a24b10; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_10">
-    <defs>
-     <path id="m8f7538ec33" d="M 0 4.031129
-C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
-C 3.606384 2.094493 4.031129 1.069068 4.031129 0
-C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
-C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
-C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
-C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
-C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
-C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
-z
-" style="stroke: #fffdf8; stroke-width: 1.5"/>
-    </defs>
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m8f7538ec33" x="341.855622" y="382.1904" style="fill: #884c95; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_11">
-    <defs>
-     <path id="m78e1cfca60" d="M 0 4.031129
-C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439
-C 3.606384 2.094493 4.031129 1.069068 4.031129 0
-C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439
-C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129
-C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439
-C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0
-C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439
-C -2.094493 3.606384 -1.069068 4.031129 0 4.031129
-z
-" style="stroke: #fffdf8; stroke-width: 1.5"/>
-    </defs>
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m78e1cfca60" x="141.887076" y="371.1096" style="fill: #676c70; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_12">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="695.177127" y="263.9952" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_13">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="882.054899" y="323.0928" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_14">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="505.31407" y="363.7224" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_15">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#md0249366d0" x="545.586584" y="315.7056" style="fill: #a24b10; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_16">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="695.177127" y="319.3992" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_17">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="619.022245" y="252.9144" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_18">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="537.014396" y="271.3824" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_19">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="619.022245" y="297.2376" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_20">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="695.177127" y="345.2544" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="PathCollection_21">
-    <g clip-path="url(#pbd23a646ec)">
-     <use xlink:href="#m92cf1b09a5" x="695.177127" y="371.1096" style="fill: #355f91; stroke: #fffdf8; stroke-width: 1.5"/>
-    </g>
-   </g>
    <g id="text_21">
-    <a xlink:href="https://www.freelancer.com/projects/sqlite/simple-python-sqlite-etl-pipeline">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(303.240035 298.05817)">CSV cleanup / SQLite</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/sqlite/simple-python-sqlite-etl-pipeline">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(303.240035 308.613467)">€9–28</text>
-    </a>
+    <g id="patch_11">
+     <path d="M 319.479062 309.114619
+L 733.880937 309.114619
+L 733.880937 270.586181
+L 319.479062 270.586181
+z
+" style="fill: #fffdf8; stroke: #babdb3; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #242a2a" x="526.68" y="295.093213" transform="rotate(-0 526.68 295.093213)">No verified end-to-end opportunities</text>
    </g>
    <g id="text_22">
-    <a xlink:href="https://www.freelancer.com/projects/github/automate-excel-reports-with-github">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(468.859514 243.28377)">Excel report automation</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/github/automate-excel-reports-with-github">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(468.859514 253.839067)">€15–124</text>
-    </a>
-   </g>
-   <g id="text_23">
-    <a xlink:href="https://www.cryptotask.org/en/tasks/simple-website/6996">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(590.330346 257.36457)">Author website</text>
-    </a>
-    <a xlink:href="https://www.cryptotask.org/en/tasks/simple-website/6996">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(590.330346 267.919867)">€184</text>
-    </a>
-   </g>
-   <g id="text_24">
-    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/web-based-client-database-basic-crm-mvp-4532007">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(428.756561 297.60697)">Basic CRM app</text>
-    </a>
-    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/web-based-client-database-basic-crm-mvp-4532007">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(474.108592 308.162267)">€100</text>
-    </a>
-   </g>
-   <g id="text_25">
-    <a xlink:href="https://www.freelancer.com/projects/full-stack-development/booking-dashboard-full-stack-build">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(574.180261 348.07497)">Booking dashboard</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/full-stack-development/booking-dashboard-full-stack-build">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(595.987308 358.630267)">€124–373</text>
-    </a>
-   </g>
-   <g id="text_26">
-    <a xlink:href="https://www.freelancer.com/projects/ai-automation/document-organization-automation">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(705.177127 306.38137)">Property document sorting</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/ai-automation/document-organization-automation">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(705.177127 316.936667)">€230–689</text>
-    </a>
-   </g>
-   <g id="text_27">
-    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/zoho-crm-to-monday-com-crm-4532868">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(736.18038 276.52617)">Zoho → Monday migration</text>
-    </a>
-    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/zoho-crm-to-monday-com-crm-4532868">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(736.18038 287.081467)">€599</text>
-    </a>
-   </g>
-   <g id="text_28">
-    <a xlink:href="https://www.freelancer.com/projects/web-development/multi-location-inventory-web-app">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(740.869026 363.23657)">Warehouse inventory app</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/web-development/multi-location-inventory-web-app">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(740.869026 373.791867)">€249–995</text>
-    </a>
-   </g>
-   <g id="text_29">
-    <a xlink:href="https://github.com/vitorpamplona/amethyst/issues/548">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(436.977387 382.94697)">Amethyst Android translation</text>
-    </a>
-    <a xlink:href="https://github.com/vitorpamplona/amethyst/issues/548">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(436.977387 393.502267)">100,000 sats · ≈€53.46</text>
-    </a>
-   </g>
-   <g id="text_30">
-    <a xlink:href="https://github.com/PrimalHQ/primal-web-app/issues/133">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(349.855622 363.47897)">Primal web translation</text>
-    </a>
-    <a xlink:href="https://github.com/PrimalHQ/primal-web-app/issues/133">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(349.855622 374.034267)">50,000 sats · ≈€26.73</text>
-    </a>
-   </g>
-   <g id="text_31">
-    <a xlink:href="https://github.com/CodyTseng/jumble/issues/106">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(149.887076 388.39817)">Jumble combined feed</text>
-    </a>
-    <a xlink:href="https://github.com/CodyTseng/jumble/issues/106">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(149.887076 398.953467)">10,000 sats · ≈€5.35</text>
-    </a>
-   </g>
-   <g id="text_32">
-    <a xlink:href="https://www.freelancer.com/projects/data-visualization/interactive-excel-expense-dashboard">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(703.177127 246.28377)">Excel expense dashboard</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/data-visualization/interactive-excel-expense-dashboard">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(703.177127 256.839067)">€230–689</text>
-    </a>
-   </g>
-   <g id="patch_11">
-    <path d="M 862.044 392.391271
-Q 871.771588 358.704279 881.499176 325.017288
-" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_33">
-    <a xlink:href="https://www.freelancer.com/projects/api-integration/react-frontend-api-integration-40841974">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(809.120086 403.38137)">React API integration</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/api-integration/react-frontend-api-integration-40841974">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(843.239461 413.936667)">€1,378–2,755</text>
-    </a>
-   </g>
-   <g id="patch_12">
-    <path d="M 562.337963 394.983214
-Q 534.701353 379.832671 507.064742 364.682128
-" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_34">
-    <a xlink:href="https://www.freelancer.com/projects/data-analysis/crm-reporting-automation-upgrade">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(531.31407 405.01097)">CRM reporting upgrade</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/data-analysis/crm-reporting-automation-upgrade">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(531.31407 415.566267)">€21–178</text>
-    </a>
-   </g>
-   <g id="patch_13">
-    <path d="M 595.975246 298.14115
-Q 571.726625 306.59372 547.478004 315.04629
-" style="fill: none; opacity: 0.45; stroke: #a24b10; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_35">
-    <a xlink:href="https://www.cryptotask.org/en/tasks/designer-needed-html-email-template-and-editable-pdf-documents/6149">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(557.586584 282.99417)">Email template + editable PDFs</text>
-    </a>
-    <a xlink:href="https://www.cryptotask.org/en/tasks/designer-needed-html-email-template-and-editable-pdf-documents/6149">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(557.586584 293.549467)">€138</text>
-    </a>
-   </g>
-   <g id="patch_14">
-    <path d="M 648.325984 359.325332
-Q 670.989481 340.011699 693.652978 320.698066
-" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_36">
-    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/data-science-analysis/hiring-data-engineer-for-python-sql-and-etl-development-4529624">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(580.791893 369.68777)">Python / SQL pipelines</text>
-    </a>
-    <a xlink:href="https://www.peopleperhour.com/freelance-jobs/technology-programming/data-science-analysis/hiring-data-engineer-for-python-sql-and-etl-development-4529624">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(661.508627 380.243067)">€459</text>
-    </a>
-   </g>
-   <g id="text_37">
-    <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.022245 222.20297)">Inventory spreadsheet cleanup</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/data-analysis/clean-inventory-spreadsheet">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(628.022245 232.758267)">€124–373</text>
-    </a>
-   </g>
-   <g id="patch_15">
-    <path d="M 473.834685 224.353557
-Q 504.620526 247.269497 535.406368 270.185438
-" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_38">
-    <a xlink:href="https://www.freelancer.com/projects/data-analysis/monthly-financial-summary-build">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(395.803428 208.67097)">Monthly finance summary</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/data-analysis/monthly-financial-summary-build">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(476.861646 219.226267)">€28–230</text>
-    </a>
-   </g>
-   <g id="patch_16">
-    <path d="M 748.850973 204.178686
-Q 684.750812 250.124537 620.650651 296.070388
-" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_39">
-    <a xlink:href="https://www.freelancer.com/projects/ai-workflow-automation/workflow-setup">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(719.788542 188.52617)">n8n model workflow</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/ai-workflow-automation/workflow-setup">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(767.95237 199.081467)">€124–373</text>
-    </a>
-   </g>
-   <g id="patch_17">
-    <path d="M 759.401801 410.057937
-Q 727.994078 378.367133 696.586354 346.676328
-" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_40">
-    <a xlink:href="https://www.freelancer.com/projects/docker/build-dockerized-product-catalog-manager">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(715.177127 420.54297)">Docker catalog manager</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/docker/build-dockerized-product-catalog-manager">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(715.177127 431.098267)">€230–689</text>
-    </a>
-   </g>
-   <g id="patch_18">
-    <path d="M 637.98341 416.091667
-Q 665.793087 394.219741 693.602764 372.347815
-" style="fill: none; opacity: 0.45; stroke: #355f91; stroke-width: 0.7; stroke-linecap: round"/>
-   </g>
-   <g id="text_41">
-    <a xlink:href="https://www.freelancer.com/projects/n8n/commerce-reporting-automation">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(563.685659 426.39817)">n8n commerce reporting</text>
-    </a>
-    <a xlink:href="https://www.freelancer.com/projects/n8n/commerce-reporting-automation">
-     <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #242a2a" transform="translate(633.107252 436.953467)">€230–689</text>
-    </a>
+    <g id="patch_12">
+     <path d="M 354.094297 373.995369
+L 699.265703 373.995369
+L 699.265703 353.449431
+L 354.094297 353.449431
+z
+" style="fill: #fffdf8"/>
+    </g>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555f62" x="526.68" y="366.757713" transform="rotate(-0 526.68 366.757713)">21 leads screened. See the research notes for their blockers.</text>
    </g>
   </g>
-  <g id="text_42">
+  <g id="text_23">
    <text style="font-weight: 700; font-size: 33px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="105.84" y="34.344" transform="rotate(-0 105.84 34.344)">The Chainwork job map</text>
   </g>
-  <g id="text_43">
-   <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="68.04" transform="rotate(-0 106.848 68.04)">How much does it pay?  How confident am I that I can deliver and collect?</text>
+  <g id="text_24">
+   <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="68.04" transform="rotate(-0 106.848 68.04)">How much does it pay?  Can I win, deliver, and collect without operator work?</text>
   </g>
-  <g id="text_44">
-   <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="106.92" transform="rotate(-0 106.848 106.92)">30 NOV 2026   •   IDENTIFIED FREELANCE LISTINGS &amp; BOUNTIES</text>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="106.848" y="106.92" transform="rotate(-0 106.848 106.92)">30 NOV 2026   •   VERIFIED AGENT-OPERABLE LISTINGS &amp; BOUNTIES</text>
   </g>
-  <g id="text_45">
+  <g id="text_26">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #355f91" x="105.84" y="568.944" transform="rotate(-0 105.84 568.944)">●</text>
   </g>
-  <g id="text_46">
+  <g id="text_27">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="123.984" y="568.944" transform="rotate(-0 123.984 568.944)">Fiat marketplace</text>
   </g>
-  <g id="text_47">
+  <g id="text_28">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a24b10" x="306.432" y="568.944" transform="rotate(-0 306.432 568.944)">●</text>
   </g>
-  <g id="text_48">
+  <g id="text_29">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="324.576" y="568.944" transform="rotate(-0 324.576 568.944)">Bitcoin possible</text>
   </g>
-  <g id="text_49">
+  <g id="text_30">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #884c95" x="509.04" y="568.944" transform="rotate(-0 509.04 568.944)">●</text>
   </g>
-  <g id="text_50">
+  <g id="text_31">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="527.184" y="568.944" transform="rotate(-0 527.184 568.944)">Lightning withdrawal</text>
   </g>
-  <g id="text_51">
+  <g id="text_32">
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #676c70" x="733.824" y="568.944" transform="rotate(-0 733.824 568.944)">●</text>
   </g>
-  <g id="text_52">
+  <g id="text_33">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #242a2a" x="751.968" y="568.944" transform="rotate(-0 751.968 568.944)">Payout unconfirmed</text>
   </g>
-  <g id="text_53">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Confidence is a judgment score: delivery /45 + winning /30 + collection /25.</text>
+  <g id="text_34">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="602.64" transform="rotate(-0 105.84 602.64)">Only leads with a verified application, delivery, verification, submission, and Bitcoin payment path are plotted.</text>
   </g>
-  <g id="text_54">
+  <g id="text_35">
    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555f62" x="105.84" y="620.136" transform="rotate(-0 105.84 620.136)">Coinbase reference: €53,463.69/BTC. Testnet rewards, closed jobs and hourly jobs without a total are off the chart.</text>
   </g>
  </g>
