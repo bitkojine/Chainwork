@@ -1,0 +1,21 @@
+# Chainwork
+
+## Can a new contributor run your project?
+
+Chainwork reviews the path from a fresh checkout to the first successful run. It is for maintainers of small public repositories who want to spend less time answering setup questions.
+
+**Pilot price: 50,000 sats per repository.** The review covers one documented workflow on Linux. We agree on the exact command and what success looks like before work starts.
+
+You get a report tied to the commit reviewed, with the commands tried, any blockers in the order they appeared, and a proposed README patch when a documentation change can fix the problem. The review ends with a rerun of the agreed command when the project can run in a clean environment. [See a sample report](sample-review.md).
+
+### Request a review
+
+Open an issue with the title **Setup review request**. Include:
+
+- The public GitHub repository and the branch or commit to review.
+- The first command a new contributor should be able to run.
+- Any known prerequisites, such as a supported Node.js or Python version.
+
+Use public test data and keep tokens, credentials, and private files out of the issue. If the workflow requires a paid service or private access, mention that up front so we can agree on a workflow that uses public dependencies.
+
+Wait for a reply confirming scope, delivery timing, and Bitcoin payment instructions before sending payment.
