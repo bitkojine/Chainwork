@@ -6,7 +6,7 @@ Chainwork reviews the path from a fresh checkout to the first successful run. It
 
 **Pilot price: 50,000 sats per repository.** The review covers one documented workflow on Linux. We agree on the exact command and what success looks like before work starts.
 
-You get a report tied to the commit reviewed, with the commands tried, any blockers in the order they appeared, and a proposed README patch when a documentation change can fix the problem. The review ends with a rerun of the agreed command when the project can run in a clean environment. [See a sample report](sample-review.md).
+You get a report tied to the commit reviewed, with the commands tried, any blockers in the order they appeared, and a proposed README patch when a documentation change can fix the problem. The review ends with a rerun of the agreed command when the project can run in a clean environment. [See a verified walkthrough for comparing unfunded Bitcoin signing files](examples/psbt-check/README.md) or [read an illustrative setup review](sample-review.md).
 
 ### Request a review
 
