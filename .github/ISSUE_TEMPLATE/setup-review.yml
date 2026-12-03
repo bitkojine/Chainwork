@@ -6,7 +6,8 @@ body:
     attributes:
       value: |
         Requests are public. Use public repositories and test data.
-        Wait for scope, timing, and payment instructions before sending Bitcoin.
+        Pay in euros (EUR), US dollars (USD), Bitcoin, or another mutually agreed currency.
+        Wait for confirmation of scope, timing, price, and payment instructions before paying.
   - type: input
     id: repository
     attributes:
@@ -26,3 +27,8 @@ body:
     attributes:
       label: Known prerequisites
       description: Include tool versions or external services if known. Leave out credentials and private data.
+  - type: input
+    id: payment_currency
+    attributes:
+      label: Preferred payment currency
+      description: Optional. For example, EUR, USD, or Bitcoin. Do not include payment details.
